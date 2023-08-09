@@ -72,7 +72,7 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `bg_30.bclim`<br>`bg_30_01.bclim` | ✓ | translate game logo |
 | `attention_low.bclim`<br>`attention_up.bclim` | ✓ | use as about screen |
 | `pop_miss.bclim` | ✓ | translate attack miss `ミス!` as `Daneben!` |
-| `16_gold_G.bclim`<br>`EXP.bclim` | ✓ | change `EXP` to `Erf.` (Erfahrung)<br>match design of `EXP.bclim` |
+| `EXP.bclim`<br>`16_gold_G.bclim` | ✓ | change `EXP` to `Erf.` (Erfahrung)<br>match design of `EXP.bclim` |
 | `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_m_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim`<br>`tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_leader.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim`<br>`tab_partner02.bclim` | ✓ | translate team `パーテイ` as `PARTY`<br>translate standby team `スタンバイ` as `STANDBY`<br>translate opponent `相手` as `OPPONENT`<br>translate partner `パートナー` as `ALLY`<br>translate leader `リーダー` as `LEADER`<br>translate monster farm `預かり所` as `ON FARM`<br>translate `登録パーティ` as `TEAM`<br>translate `交換` as `EXCHANGE`<br>translate `メンバー` as `MEMBERS`<br>translate `自分` as `ME`<br>_(text in EN)_ |
 | `A_button.bclim`<br>`B_button.bclim`<br>`start.bclim`<br>`start_02.bclim`<br>`X_button_02.bclim`<br>`Y_button.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_05.bclim`<br>`Y_button_06.bclim`<br>`Y_button_07.bclim` | ✓ | translate texts<br>_(text in EN)_ |
 | `present_00.bclim`<br>`present_01.bclim`<br>`present_02.bclim` | ✓ | translate monster names<br>_(text in EN)_ |

@@ -71,20 +71,20 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
 | `bg_30.bclim`<br>`bg_30_01.bclim` | ✓ | translate game logo |
 | `attention_low.bclim`<br>`attention_up.bclim` | ✓ | use as about screen |
-| `pop_miss.bclim` | ✓ | translate attack miss `ミス!` as `Daneben!` |
-| `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_m_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim`<br>`tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_leader.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim`<br>`tab_partner02.bclim` | ✓ | translate team `パーテイ` as `PARTY`<br>translate standby team `スタンバイ` as `STANDBY`<br>translate opponent `相手` as `OPPONENT`<br>translate partner `パートナー` as `ALLY`<br>translate leader `リーダー` as `LEADER`<br>translate monster farm `預かり所` as `ON FARM`<br>translate `登録パーティ` as `TEAM`<br>translate `交換` as `EXCHANGE`<br>translate `メンバー` as `MEMBERS`<br>translate `自分` as `ME`<br>_(text in EN)_ |
-| `A_button.bclim`<br>`B_button.bclim`<br>`start.bclim`<br>`start_02.bclim`<br>`X_button_02.bclim`<br>`Y_button.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_05.bclim`<br>`Y_button_06.bclim`<br>`Y_button_07.bclim` | ✓ | translate texts<br>_(text in EN)_ |
-| `present_00.bclim`<br>`present_01.bclim`<br>`present_02.bclim` | ✓ | translate monster names<br>_(text in EN)_ |
-| `limited_ranking.bclim`<br>`class_ranking.bclim`<br>`community_ranking.bclim` | ✓ | translate `ルール限定!  チャレンジヤーズGP` as `LIMITED RANKING! GP`<br>translate `めざせ最強!  マスターズGP` as `CLASS RANKING! GP`<br>translate `コミュニティ  ランキング` as `Community Ranking`<br>_(text in EN)_ |
-| `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `You Win!!!`<br>translate `上位入賞しました!!` as `You made Top Rank!!`<br>translate `上位日指して頑張って!!` as `Aim for Top Rank!`<br>_(text in EN)_ |
-| `ic_beginner.bclim` | ✓ | translate `初心者` as `NEW`<br>_(text in EN)_ |
-| `ttl_battle_track.bclim` | ✓ | translate `戦いの軌跡` as `BATTLE TRACKS`<br>_(text in EN)_ |
+| `pop_miss.bclim` | ✓ | translate attack miss `ミス!` as `MISS!` |
+| `party.bclim`<br>`standby.bclim`<br>`p_party.bclim`<br>`p_standby.bclim`<br>`tab_party.bclim`<br>`tab_standby.bclim`<br>`tab_m_party.bclim`<br>`tab_p_standby.bclim`<br>`tab_m_keeproom.bclim`<br>`tab_entry_p.bclim`<br>`tab_exchange.bclim`<br>`tab_leader.bclim`<br>`tab_member.bclim`<br>`tab_my.bclim`<br>`tab_partner.bclim`<br>`tab_partner02.bclim` | ✓ | translate team `パーテイ` as `PARTY`<br>translate standby team `スタンバイ` as `STANDBY`<br>translate opponent `相手` as `OPPONENT`<br>translate partner `パートナー` as `ALLY`<br>translate leader `リーダー` as `LEADER`<br>translate monster farm `預かり所` as `ON FARM`<br>translate `登録パーティ` as `TEAM`<br>translate `交換` as `EXCHANGE`<br>translate `メンバー` as `MEMBERS`<br>translate `自分` as `ME` |
+| `A_button.bclim`<br>`B_button.bclim`<br>`start.bclim`<br>`start_02.bclim`<br>`X_button_02.bclim`<br>`Y_button.bclim`<br>`Y_button_03.bclim`<br>`Y_button_04.bclim`<br>`Y_button_05.bclim`<br>`Y_button_06.bclim`<br>`Y_button_07.bclim` | ✓ | translate texts |
+| `present_00.bclim`<br>`present_01.bclim`<br>`present_02.bclim` | ✓ | translate monster names |
+| `limited_ranking.bclim`<br>`class_ranking.bclim`<br>`community_ranking.bclim` | ✓ | translate `ルール限定!  チャレンジヤーズGP` as `LIMITED RANKING! GP`<br>translate `めざせ最強!  マスターズGP` as `CLASS RANKING! GP`<br>translate `コミュニティ  ランキング` as `Community Ranking` |
+| `gp_result_01.bclim`<br>`gp_result_02.bclim`<br>`gp_result_03.bclim` | ✓ | translate `あなたが優勝です!!` as `You Win!!!`<br>translate `上位入賞しました!!` as `You made Top Rank!!`<br>translate `上位日指して頑張って!!` as `Aim for Top Rank!` |
+| `ic_beginner.bclim` | ✓ | translate `初心者` as `NEW` |
+| `ttl_battle_track.bclim` | ✓ | translate `戦いの軌跡` as `BATTLE TRACKS` |
 | `inuduka_taichi.bclim`<br>`horii_yuuji.bclim`<br>`toriyama_akira.bclim`<br>`sugiyama_kouichi.bclim` | ✓ | translate developer names |
 
 ## `NaviMap`
 _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | File | Status | Comment |
 | ---- | :----: | ------- |
-| `X_menu.bclim` | ✓ | translate `メニュー` as `Menü` |
+| `X_menu.bclim` | ✓ | translate `メニュー` as `Menu` |
 | `navi_mapname_01.bclim`<br>`navi_mapname_02.bclim`<br>`navi_mapname_03.bclim`<br>`navi_mapname_04.bclim`<br>`navi_mapname_05.bclim`<br>`navi_mapname_06.bclim`<br>`navi_mapname_07.bclim`<br>`navi_mapname_08.bclim`<br>`navi_mapname_09.bclim`<br>`navi_mapname_10.bclim`<br>`navi_mapname_11.bclim`<br>`navi_mapname_12.bclim`<br>`navi_mapname_16.bclim` | ✓ | translate locations |
 | `navi_mapname_13.bclim`<br>`navi_mapname_14.bclim`<br>`navi_mapname_15.bclim`<br>`navi_mapname_17.bclim` | ✓ | translate locations |
