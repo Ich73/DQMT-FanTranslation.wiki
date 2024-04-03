@@ -65,7 +65,9 @@ Navigation:
 | `FontLarge.bcfnt`   | ✓ | |
 
 ## `Layout`
-_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+> [!NOTE]
+> Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
@@ -84,7 +86,9 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | ... | ... | ... |
 
 ## `NaviMap`
-_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+> [!NOTE]
+> Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `hp.bclim` | ✓ | change `HP` to `LP` (Lebenspunkte) |

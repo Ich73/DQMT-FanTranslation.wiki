@@ -65,7 +65,9 @@ Navigation:
 | `FontLarge.bcfnt`   | ✓ | |
 
 ## `Layout`
-_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+> [!NOTE]
+> Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `title_menu_bg.bclim`<br>`title_up_logo.bclim` | ✓ | translate game title and logo |
@@ -82,7 +84,9 @@ _Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
 | `inuduka_taichi.bclim`<br>`horii_yuuji.bclim`<br>`toriyama_akira.bclim`<br>`sugiyama_kouichi.bclim` | ✓ | translate developer names |
 
 ## `NaviMap`
-_Note:_ Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+> [!NOTE]
+> Only `.bclim`, `.bclyt` and `.bclan` files are listed, not `.arc` files.
+
 | File | Status | Comment |
 | ---- | :----: | ------- |
 | `X_menu.bclim` | ✓ | translate `メニュー` as `Menu` |

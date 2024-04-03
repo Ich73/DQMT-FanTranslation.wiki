@@ -1,5 +1,6 @@
-These instructions show you how to install a [Release](https://github.com/Ich73/DQMT-FanTranslation/releases/latest) on Citra.  
-Alternatively you can use a LayeredFS Patch on Citra by following [Installing on Citra (LayeredFS)](https://github.com/Ich73/DQMT-FanTranslation/wiki/Installing-on-Citra-(LayeredFS)).
+> [!IMPORTANT]
+> These instructions show you how to install a [Release](https://github.com/Ich73/DQMT-FanTranslation/releases/latest) on Citra.  
+> Alternatively you can use a LayeredFS Patch on Citra by following [Installing on Citra (LayeredFS)](https://github.com/Ich73/DQMT-FanTranslation/wiki/Installing-on-Citra-(LayeredFS)).
 
 ## Prerequisites
 You need:
@@ -10,7 +11,8 @@ You need:
   * [Game Patcher](https://github.com/Ich73/GamePatcher/releases/latest)
 
 ## Setup 
-_Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
+> [!NOTE]
+> The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
 
 ### Dumping
 First you need to obtain a `.cia` _or_ `.3ds` file of the game from your original copy of the game: [Dumping the Game (CIA)](https://github.com/Ich73/DQMT-FanTranslation/wiki/Dumping#game-cia) _or_ [Dumping the Game (3DS)](https://github.com/Ich73/DQMT-FanTranslation/wiki/Dumping#game-3ds).

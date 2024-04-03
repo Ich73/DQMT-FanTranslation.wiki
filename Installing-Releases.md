@@ -1,5 +1,6 @@
-These instructions show you how to install a [Release](https://github.com/Ich73/DQMT-FanTranslation/releases/latest) on your 3DS with CFW.   
-If you want to install a Release on Citra read [Installing on Citra](https://github.com/Ich73/DQMT-FanTranslation/wiki/Installing-on-Citra).
+> [!IMPORTANT]
+> These instructions show you how to install a [Release](https://github.com/Ich73/DQMT-FanTranslation/releases/latest) on your 3DS with CFW.   
+> If you want to install a Release on Citra read [Installing on Citra](https://github.com/Ich73/DQMT-FanTranslation/wiki/Installing-on-Citra).
 
 ## Prerequisites
 You need:
@@ -10,7 +11,8 @@ You need:
   * [Game Patcher](https://github.com/Ich73/GamePatcher/releases/latest)
 
 ## Setup 
-_Note:_ The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
+> [!NOTE]
+> The setup is only required to do a single time. Once this is done you can skip to [Patching](#patching) for updating the game.  
 
 ### Dumping
 First you need to obtain a `.cia` file of the game from your original copy of the game: [Dumping the Game](https://github.com/Ich73/DQMT-FanTranslation/wiki/Dumping#game-cia).
@@ -31,7 +33,8 @@ To apply the downloaded patches to the dumped `.cia` file(s) do the following:
     * `all` to delete all folders in the current directory as well as all the downloaded tools
 
 ## Installing
-_Note:_ To avoid losing your save file, I recommend taking a backup of your save using [Checkpoint](https://github.com/FlagBrew/Checkpoint) before installing the game.  
+> [!WARNING]
+> To avoid losing your save file, I recommend taking a backup of your save using [Checkpoint](https://github.com/FlagBrew/Checkpoint) before installing the game.  
 
 The last step is to install the patched `.cia` file(s) on your 3DS.
   * Copy the `.cia` files(s) to the folder `/cias` on the SD card of your 3DS
